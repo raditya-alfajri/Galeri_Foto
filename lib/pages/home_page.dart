@@ -173,7 +173,7 @@ class _HomePageState extends State<HomePage> {
           children: [
             Expanded(
               child: Image.network(
-                photo.imageUrl,
+                photo.ImageUrl,
                 fit: BoxFit.cover,
                 errorBuilder: (context, error, stackTrace) =>
                 const Center(
