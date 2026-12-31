@@ -32,7 +32,7 @@ class DetailPhotoPage extends StatelessWidget {
           ClipRRect(
             borderRadius: BorderRadius.circular(12),
             child: Image.network(
-              photo.ImageUrl,
+              photo.imageUrl,
               fit: BoxFit.cover,
               errorBuilder: (context, error, stackTrace) =>
               const SizedBox(height: 200, child: Icon(Icons.broken_image,
