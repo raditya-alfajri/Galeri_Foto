@@ -14,7 +14,7 @@ Future<void> main() async {
     return;
   }
 // await: tunggu koneksi Supabase siap sebelum aplikasi tampil.
-  await Supabase.initialize(url: supabaseUrl, anonKey: supabaseAnonKey);
+  await Supabase.initialize(url: supabaseUrl, publishableKey: supabaseAnonKey);
   runApp(const GaleriApp());
 }
 class GaleriApp extends StatelessWidget {

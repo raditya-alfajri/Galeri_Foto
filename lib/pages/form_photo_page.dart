@@ -76,7 +76,7 @@ class _FormPhotoPageState extends State<FormPhotoPage> {
       return Image.file(File(_gambarBaru!.path), fit: BoxFit.cover);
     }
     if (_modeEdit) {
-      return Image.network(widget.photo!.ImageUrl, fit: BoxFit.cover);
+      return Image.network(widget.photo!.imageUrl, fit: BoxFit.cover);
     }
     return const Center(child: Text('Belum ada gambar'));
   }

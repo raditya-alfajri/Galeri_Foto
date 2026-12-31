@@ -92,7 +92,7 @@ class PhotoService {
       if (pathBaru != null) await _hapusFile(pathBaru);
       throw Exception('Gagal memperbarui foto: $e');
     }
-    if (pathBaru != null) await _hapusFile(photo.ImagePath);
+    if (pathBaru != null) await _hapusFile(photo.imagePath);
     return Photo.fromMap(row);
   }
   /// Alur hapus: hapus baris di tabel → hapus file di Storage.
@@ -102,6 +102,6 @@ class PhotoService {
     } catch (e) {
       throw Exception('Gagal menghapus foto: $e');
     }
-    await _hapusFile(photo.ImagePath);
+    await _hapusFile(photo.imagePath);
   }
 }
